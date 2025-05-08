@@ -1,6 +1,7 @@
 #include <Windows.h>
 #include "KamataEngine.h"
 #include "GameScene.h"
+#pragma once
 
 using namespace KamataEngine;
 

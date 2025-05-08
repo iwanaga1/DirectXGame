@@ -1,5 +1,7 @@
 #pragma once
 #include "KamataEngine.h"
+#include "Player.h"
+
 
 //ゲームシーン
 class GameScene 
@@ -10,7 +12,8 @@ class GameScene
 	KamataEngine::WorldTransform worldTransform_;
 	//カメラ
 	KamataEngine::Camera camera_;
-
+	//プレイヤー
+	Player* player_ = nullptr;
 
 public:
 	//初期化
