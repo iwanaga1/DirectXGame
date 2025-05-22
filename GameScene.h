@@ -1,6 +1,7 @@
 #pragma once
 #include "KamataEngine.h"
 #include "Player.h"
+#include "Skydome.h"
 #include <vector>
 
 class GameScene {
@@ -9,6 +10,7 @@ public:
 	void Update();
 	void Draw();
 	bool isDebugCameraActive_ = false;
+	KamataEngine::Model* modelSkydome_ = nullptr;
 
 private:
 	uint32_t textureHandle_ = 0;
@@ -18,4 +20,5 @@ private:
 	Player* player_ = nullptr;
 	std::vector<std::vector<KamataEngine::WorldTransform*>> worldTransformBlocks_;
 	KamataEngine::DebugCamera* debugCamera_ = nullptr;
+	Skydome* skydome_ = nullptr;
 };
