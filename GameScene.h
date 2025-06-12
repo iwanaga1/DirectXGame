@@ -1,5 +1,6 @@
 #pragma once
 #include "KamataEngine.h"
+#include "MapChipField.h"
 #include "Player.h"
 #include "Skydome.h"
 #include <vector>
@@ -11,6 +12,8 @@ public:
 	void Draw();
 	bool isDebugCameraActive_ = false;
 	KamataEngine::Model* modelSkydome_ = nullptr;
+	MapChipField* mapChipField_ = nullptr;
+	void GenerateBlocks();
 
 private:
 	uint32_t textureHandle_ = 0;
