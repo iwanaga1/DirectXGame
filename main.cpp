@@ -1,6 +1,9 @@
 // #include <Windows.h>
 #pragma once
 #include "KamataEngine.h"
+// #include <Windows.h>
+#pragma once
+#include "KamataEngine.h"
 using namespace KamataEngine;
 #include "GameScene.h"
 
@@ -11,7 +14,7 @@ class Gamescene {};
 int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 
 	// エンジンの初期化
-	KamataEngine::Initialize(L"GC2D_03_イワナガ__ソラAL3");
+	KamataEngine::Initialize(L"GC2D_03_イワナガ_ソラ_AL3");
 
 	// DirectXcommonインスタンスの取得
 	DirectXCommon* dxCommon = DirectXCommon::GetInstance();
