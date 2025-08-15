@@ -60,7 +60,7 @@ void Player::Update() {
 	    }
 	}*/
 
-	
+	//
 	AnimateTurn();
 
 	worldTransform_.matWorld_ = MakeaffineMatrix(worldTransform_.scale_, worldTransform_.rotation_, worldTransform_.translation_);
